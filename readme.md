@@ -188,7 +188,7 @@ FOCUS:
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anas-ike&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=FFFFFF" alt="Top Languages" width="45%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anas-ike&bg_color=0D1117&color=00FF41&line=FF0080&point=00FFFF&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=anas-ike&bg_color=0D1117&color=00FF41&line=FF0080&point=00FFFF&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
 
 </div>
 
