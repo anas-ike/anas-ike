@@ -172,7 +172,7 @@ FOCUS:
 
 <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=00FF41" alt="Primary Tech — TypeScript" />
 <img src="https://img.shields.io/badge/FOCUS-Frontend_%2F_Full--Stack-FF0080?style=for-the-badge&logoColor=white" alt="Focus — Frontend / Full-Stack" />
-<img src="https://img.shields.io/badge/PUBLIC_REPOS-14-00FFFF?style=for-the-badge&logoColor=black" alt="14 public repositories" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fanas-ike&query=%24.public_repos&label=PUBLIC_REPOS&color=00FFFF&style=for-the-badge&logoColor=black" alt="Public repositories (live count)" />
 <img src="https://img.shields.io/badge/STATUS-Mostly_Sleepless-00FF41?style=for-the-badge&logoColor=black" alt="Status — Mostly sleepless" />
 
 </div>
