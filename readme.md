@@ -34,7 +34,7 @@
 ```bash
 > ACCESS GRANTED: Lights.out.#0
 > ALIAS: anas-ike
-> CLEARANCE LEVEL: Frontend / Full-Stack Engineer
+> CLEARANCE LEVEL: Hobby coder
 > LOCATION: The public internet
 > CORPORATION: Independent / Open Source
 > STATUS: Mostly sleepless, always building
