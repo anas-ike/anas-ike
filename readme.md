@@ -251,6 +251,18 @@ If the work is useful, open an issue, improve the docs, share a project, or star
 
 <div align="center">
 
+## 🎧 NOW PLAYING 🎧
+
+[![Spotify Now Playing](https://spotify-github-profile.kittinanx.com/api/view?uid=82kz1tfqi84c9fib7b9kfc15h&cover_image=true&theme=default&show_offline=true&background_color=050510&bar_color=00ff9d&border_radius=12&interchange=false&profanity=false&hide_remaster=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=82kz1tfqi84c9fib7b9kfc15h&redirect=true)
+
+<sub>Live from Spotify · tap the card to play the track</sub>
+
+</div>
+
+---
+
+<div align="center">
+
 ### ⚡ SYSTEM MONITORING ⚡
 
 <img src="https://komarev.com/ghpvc/?username=anas-ike&color=00FF41&style=for-the-badge&label=NEURAL+CONNECTIONS" alt="Profile Views"/>
